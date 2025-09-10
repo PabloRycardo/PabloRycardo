@@ -1,4 +1,12 @@
-## Hi there 👋
+## Olá 👋
+
+## 👾 Analista Júnior | Stefanini Group 👾
+
+🕹️ Aprendiz | Entusiasta da tecnologia | Amante de games 🕹️ 
+
+Estudando para me tornar um competente desenvolvedor 
+
+Buscando sempre evoluir
 
 <!--
 **PabloRycardo/PabloRycardo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
